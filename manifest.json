@@ -1,0 +1,47 @@
+{
+    "name": "DevForge - Developer Tools",
+    "short_name": "DevForge",
+    "description": "Free online developer tools: JSON formatter, regex tester, JWT decoder, CSS generators, and more.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#0f172a",
+    "theme_color": "#3b82f6",
+    "orientation": "any",
+    "scope": "/",
+    "lang": "en",
+    "categories": ["developer tools", "productivity", "utilities"],
+    "icons": [
+        {
+            "src": "/assets/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/assets/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "JSON Formatter",
+            "short_name": "JSON",
+            "description": "Format and validate JSON",
+            "url": "/tools/json-formatter/"
+        },
+        {
+            "name": "Regex Tester",
+            "short_name": "Regex",
+            "description": "Test regular expressions",
+            "url": "/tools/regex-tester/"
+        },
+        {
+            "name": "JWT Decoder",
+            "short_name": "JWT",
+            "description": "Decode JWT tokens",
+            "url": "/tools/jwt-decoder/"
+        }
+    ]
+}

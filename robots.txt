@@ -1,0 +1,11 @@
+# Robots.txt for DevForge
+# https://devareayt.in/
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://devareayt.in/sitemap.xml
+
+# Crawl-delay for politeness (optional)
+Crawl-delay: 1
